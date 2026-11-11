@@ -10,6 +10,8 @@ from pathlib import Path
 from workspace_autorun_scan import main, scan
 
 
+import utils.transport
+import utils.session
 class WorkspaceAutorunScanTest(unittest.TestCase):
     def setUp(self) -> None:
         self.tmp = tempfile.TemporaryDirectory()
